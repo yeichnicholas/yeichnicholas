@@ -6,18 +6,13 @@ San Antonio, Texas
 
 Building the automation layer for **Property Management Companies**: lease workflows, maintenance dispatch, and internal ops tooling. Building **[LeaseLoom](https://leaseloom.org)** as the product proof point: AI agents that handle the repetitive, high-volume ops work property managers do by hand today.
 
-<a href="https://openai.com/business/partners/">
-  <img src="openai-select-partner.png" alt="OpenAI Select Partner" width="200">
-</a>
-
-My company, **Yeich Media LLC**, is an OpenAI Select Partner in the OpenAI Partner Network.
 
 ---
 
 ### What I'm building
 
 - **[LeaseLoom](https://leaseloom.org)**: AI automation platform for property management. Lease processing, maintenance triage, tenant comms, and reporting, built as composable agents rather than one monolith.
-- **[Yeich Media](https://yeichmedia.com)**: AI operations for property management.
+- **[Yeich Media](https://yeichmedia.com)**: My businesses and how I run them!
 
 ### How I work
 
