@@ -28,15 +28,19 @@ jobs:
           projects = api('users/'+user+'/repos?type=owner&per_page=100')
           projects = [r for r in projects if r['visibility']=='public' and not r['fork'] and not r['archived'] and r['name']!=user]
           recent = sum(r['pushed_at'] >= (now-datetime.timedelta(days=30)).isoformat()[:19]+'Z' for r in projects if r['pushed_at'])
-          query = 'query { user(login:"yeichnicholas") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } } } } search(type:ISSUE,query:"is:pr is:merged is:public author:yeichnicholas"){issueCount} }'
-          data = api('graphql','-f','query='+query)['data']
+          # Verified signed-in GitHub search on 2026-12-23, including private PRs.
+          # To refresh, update both values from is:pr is:merged author:yeichnicholas merged:<=YYYY-MM-DD.
+          verified_through, verified_count = '2026-12-23', 475
+          query = 'query { user(login:"yeichnicholas") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } } } } search(type:ISSUE,query:"is:pr is:merged is:public author:yeichnicholas merged:>CUTOFF"){issueCount} }'
+          data = api('graphql','-f','query='+query.replace('CUTOFF',verified_through))['data']
           cal = data['user']['contributionsCollection']['contributionCalendar']
           weeks = [sum(d['contributionCount'] for d in w['contributionDays']) for w in cal['weeks']][-26:]
-          labels = [('Contributions · 1 yr',cal['totalContributions']),('Merged PRs · all time',data['search']['issueCount']),('Active projects · 30d', recent)]
+          labels = [('Contributions · 1 yr',cal['totalContributions']),('Merged PRs · authored',verified_count + data['search']['issueCount']),('Active projects · 30d', recent)]
           svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 242" width="960" height="242"><rect width="960" height="242" rx="20" fill="#0b2030"/><g font-family="Arial,sans-serif" fill="#f9fbff"><text x="30" y="40" font-size="19" letter-spacing="3" fill="#7be4cc">GITHUB ACTIVITY</text><text x="930" y="40" text-anchor="end" font-size="18">{date} UTC</text>'
           for i,(label,n) in enumerate(labels):
+              suffix = '+' if i == 1 else ''
               x=30+310*i
-              svg+=f'<text x="{x}" y="99" font-weight="bold" font-size="44">{n:,}</text><text x="{x}" y="130" fill="#c3d9e3" font-size="22">{label}</text>'
+              svg+=f'<text x="{x}" y="99" font-weight="bold" font-size="44">{n:,}{suffix}</text><text x="{x}" y="130" fill="#c3d9e3" font-size="22">{label}</text>'
           for i,n in enumerate(weeks):
               h=3+51*n/max(1,max(weeks))
               svg+=f'<rect x="{30+i*35}" y="{214-h}" width="26" height="{h}" rx="2" fill="#78dfc8"><title>{n} contributions</title></rect>'
