@@ -1,34 +1,29 @@
 # Nicholas Yeich
 
-Building AI-driven operations infrastructure for property management.
+**Entrepreneur · Product builder · Operator**
 
-San Antonio, Texas
-
-Building the automation layer for **Property Management Companies**: lease workflows, maintenance dispatch, and internal ops tooling. Building **[LeaseLoom](https://leaseloom.org)** as the product proof point: AI agents that handle the repetitive, high-volume ops work property managers do by hand today.
-
-
----
+I'm Nick. I love designing software as much as I love selling it. My background is in sales and operations, so I tend to start with the parts of a workday that make people say, “There has to be an easier way to do this.”
 
 ### What I'm building
 
-- **[LeaseLoom](https://leaseloom.org)**: AI automation platform for property management. Lease processing, maintenance triage, tenant comms, and reporting, built as composable agents rather than one monolith.
-- **[Yeich Media](https://yeichmedia.com)**: My businesses and how I run them!
+**[LeaseLoom](https://leaseloom.org) · Property management**
 
-### How I work
+LeaseLoom is my main focus. I'm designing it around the details property managers have to keep track of every day. When a tenant reports a leak, who’s handling the repair? Has anyone updated the tenant? What still needs a follow-up?
 
-Solo builder, agent-first workflow: I pair AI tooling (Claude Code, Codex, Cursor, Perplexity) across research, infra, and shipping, and still write code by hand where it matters. `pr-review-agent` below is one piece of that toolkit.
+**Tidepool · Productivity**
 
-### Stack
+I love tools like ClickUp enough that I started building my own. With Tidepool, I'm designing the workspace I want to open every morning, with my tasks, project boards, and docs in one place.
 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Notion](https://img.shields.io/badge/notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+**[Yeich Media](https://yeichmedia.com) · Sales and operations**
+
+At Yeich Media, I work on how businesses find new clients, follow up with prospects, and automate the repetitive parts of sales.
+
+### How I build
+
+I map out the workflow, design the screens, and direct AI agents in Claude Code and Codex to write most of the code. Then I walk through the product as a user and rethink anything that feels awkward. That's my favorite part.
 
 ---
 
-### Connect
+Outside of work, you'll find me surfing on the Texas coast or hiking in Big Bend.
 
-- **Site:** [leaseloom.org](https://leaseloom.org)
-- **LinkedIn:** [nicholas-yeich](https://www.linkedin.com/in/nicholas-yeich/)
+[LinkedIn](https://www.linkedin.com/in/nicholas-yeich/) · [X](https://x.com/NickYeich) · [LeaseLoom](https://leaseloom.org)
