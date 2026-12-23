@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="290" viewBox="0 0 1080 290">
+<title>Nicholas Yeich — Entrepreneur, product builder and operator</title>
+<defs>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#254150"/></pattern>
+<clipPath id="frame"><rect width="1080" height="290" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="#0b1c2b" d="M0 0H1080V290H0Z"/>
+<path fill="url(#grid)" d="M0 0H1080V290H0Z" opacity=".52"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="50" y="82" fill="#84eddb" font-size="21" font-weight="700" letter-spacing="4">PRODUCT / DESIGN / OPERATIONS</text>
+<text x="45" y="171" font-size="82" font-weight="700" letter-spacing="-4" fill="#fffaf0">Nicholas Yeich</text>
+<text x="51" y="227" fill="#c9d8e1" font-size="27">Entrepreneur · Product builder · Operator</text>
+</g>
+<circle cx="920" cy="134" r="84" fill="#ff9869"/>
+<path d="M640 290 Q780 118 909 180 T1150 108 V350H640" fill="#0b1c2b"/>
+<g fill="none" stroke="#71e6d0" stroke-width="3">
+<path transform="translate(0 0)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 11)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 22)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 33)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 44)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 55)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 66)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 77)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 88)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 99)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 110)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 121)" d="M600 339 Q780 118 909 180 T1150 108"/>
+<path transform="translate(0 132)" d="M600 339 Q780 118 909 180 T1150 108"/>
+</g>
+<g transform="translate(755 119) rotate(-13)" stroke-linejoin="round">
+<path d="M-65 -8 0 -64 65 -8 52 -8V52H-52V-8Z" fill="#92e9d9" stroke="#fffaf0" stroke-width="19"/>
+<path d="M-65 -8 0 -64 65 -8 52 -8V52H-52V-8Z M-15 52V10H15V52" fill="none" stroke="#0b1c2b" stroke-width="7"/>
+</g>
+<path d="M797 144 872 179 842 187 861 219 839 232 820 199 799 222Z" stroke="#fffaf0" stroke-width="8" stroke-linejoin="round" fill="#0b1c2b"/>
+<path fill="#fffaf0" d="M1016 28Q1018 54 1042 56Q1018 58 1016 84Q1014 58 990 56Q1014 54 1016 28"/>
+</g>
+</svg>
