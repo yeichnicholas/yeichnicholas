@@ -21,9 +21,9 @@ I design the screens, map out the workflow, and direct AI agents in Claude Code 
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-a54c30?style=flat&logo=claude&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-126961?style=flat) ![GitHub](https://img.shields.io/badge/GitHub-18384c?style=flat&logo=github&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-ad560b?style=flat&logo=cloudflare&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-16634e?style=flat&logo=supabase&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-983656?style=flat&logo=n8n&logoColor=white) ![ClickUp](https://img.shields.io/badge/ClickUp-5742a6?style=flat&logo=clickup&logoColor=white)
 
-[![GitHub activity · contributions, public merged pull requests, and active projects](./activity.svg)](https://github.com/yeichnicholas/yeichnicholas/actions)
+[![GitHub activity · contributions, merged pull requests I authored, and active projects](./activity.svg)](https://github.com/yeichnicholas/yeichnicholas/actions)
 
-<sub>Updated daily · Bars show weekly contributions over 26 weeks. Merged PRs are public. Active projects count public, non-archived projects I own with a push in the past 30 days, excluding forks and this profile.</sub>
+<sub>Merged PRs count my authored PRs across public and private projects as of Dec 23, 2026, plus subsequent public merges. The + marks a minimum because new private merges require a separate count. The chart refreshes daily and shows 26 weeks of contributions. Active projects count public, non-archived projects I own with a push in the past 30 days, excluding forks and this profile.</sub>
 
 ---
 
