@@ -4,6 +4,9 @@
 
 **Hey, I'm Nick.** I came to software through sales and operations. I love selling a product, but I can spend just as long figuring out which three things someone should see when they open it on Monday morning.
 
+
+![Nicholas Yeich’s coastal founder studio](./founder-office.svg)
+
 ### What I'm building
 
 **[LeaseLoom](https://leaseloom.org) · My main focus**  
